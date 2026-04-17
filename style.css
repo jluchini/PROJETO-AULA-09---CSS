@@ -1,0 +1,56 @@
+h1 {
+    color: purple;
+    border:  5px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 30px;
+}
+
+h1:hover {
+    background-color: aliceblue;
+}
+
+h2 {
+    border-top: 2px solid black;
+    border-right: 2px solid black;
+    border-top-right-radius: 5px;
+    margin: 20px 50px 30px 10px;
+    outline: 2px red solid;
+}
+
+/* Pseudo Classes */
+a:link {
+    text-decoration: none;
+    color: green;
+}
+
+a:hover {
+    color: purple;
+    font-size: 22px;
+}
+
+a:active {
+    text-decoration: underline;
+    color: black;
+}
+
+a:visited {
+    color: aqua;
+}
+
+/* Pseudo elementos */
+p::first-letter {
+    font-size: 50px;
+}
+
+h3::before {
+    content: "- ";
+    color: blue;
+    font-size: 32px;
+}
+
+h3::after {
+    content: " -";
+    color: blue;
+    font-size: 32px;
+}
